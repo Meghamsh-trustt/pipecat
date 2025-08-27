@@ -1789,7 +1789,6 @@ class DailyOutputTransport(BaseOutputTransport):
         Args:
             frame: The DTMF frame containing tone information.
         """
-        print(f"Sending DTMF: {frame.button.value} to {frame.transport_destination}")
         await self._client.send_dtmf(
             {
                 "sessionId": frame.transport_destination,
